@@ -1,6 +1,6 @@
 # 今签 · Android
 
-[下载 v0.2.3 安装包](https://github.com/Vastr0w0/jinqian-updates/releases/download/v0.2.3/jinqian-v0.2.3.apk) · [最新版及校验文件](https://github.com/Vastr0w0/jinqian-updates/releases/latest) · [更新记录](CHANGELOG.md)
+[下载 v0.2.4 安装包](https://github.com/Vastr0w0/jinqian-updates/releases/download/v0.2.4/jinqian-v0.2.4.apk) · [最新版及校验文件](https://github.com/Vastr0w0/jinqian-updates/releases/latest) · [更新记录](CHANGELOG.md)
 
 今签是一款自用的 Android 签到辅助工具。支持 Android 9 及以上版本。使用前先登录各自的官方应用，检查当前账号和游戏角色。
 
@@ -17,6 +17,12 @@
 3. 保持手机解锁并点「一键签到」。遇到验证、登录或无法识别的页面，请在官方应用内手动确认。熄屏会停止本轮操作。
 
 本项目与三款应用的运营方无关。请遵守各平台规则。不同版本的页面和系统限制会影响可用性，实际奖励以各官方应用为准。
+
+## 网盘个人页
+
+今签在「我的」页优先识别右上角的签到日历，其次是会员中心或独立的 SVIP 等级按钮。仅把日历当作入口，确认成长值相关的签到结果后才记成功。遇到单独的积分奖励页不继续提交。无法识别独立入口时，会提示你手动打开日历或会员等级，并在个人页等候约 16 秒。请留在网盘内，进入成长值页后让今签继续。
+
+识别网盘个人页时，今签会短暂请求读取该应用中默认未列出的可见控件，并在离开这一步后恢复。只使用控件本身的点击动作，不会根据截图位置直接点屏幕。
 
 ## 反馈卡住的问题
 
