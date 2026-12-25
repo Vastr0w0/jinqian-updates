@@ -1,6 +1,6 @@
 # 今签 · Android
 
-[下载 v0.2.7 安装包](https://github.com/Vastr0w0/jinqian-updates/releases/download/v0.2.7/jinqian-v0.2.7.apk) · [最新版及校验文件](https://github.com/Vastr0w0/jinqian-updates/releases/latest) · [更新记录](CHANGELOG.md)
+[下载 v0.2.8 安装包](https://github.com/Vastr0w0/jinqian-updates/releases/download/v0.2.8/jinqian-v0.2.8.apk) · [最新版及校验文件](https://github.com/Vastr0w0/jinqian-updates/releases/latest) · [更新记录](CHANGELOG.md)
 
 今签是一款自用的 Android 签到辅助工具。支持 Android 9 及以上版本。使用前先登录各自的官方应用，检查当前账号和游戏角色。
 
@@ -40,8 +40,12 @@
 
 1. 在「问题反馈」里点「失败截图」旁的「开启」，阅读提示后确认。默认只记录文字，不开启也可复制或打包。更新前的页面无法补拍。
 2. 回首页重新执行，等本轮结束。每个应用执行或观察一次算一条。全局最多 3 条，新一条开始时自动清除最早的图文。升级时旧记录也只保留最近 3 条，启动、执行或查看时还会清理超过 7 天的记录。
-3. 点「预览并打包最近 3 条」。图片默认不附带，可先「放大与遮挡」，拖动框住昵称、头像、文件名、位置、车牌、二维码或角色信息，点「完成」后勾选「附上这张截图」。遮挡只应用于本次导出的图片。也可删除原图，保留文字。
-4. 选择保存 ZIP 的位置，确认内容后自行分享给可信的人。ZIP 内有 diagnostics.txt 及勾选的图片。已导出的文件和剪贴板内容由本人管理，不随今签清理。
+3. 点「预览并复制图文」，按需选择记录。图片默认不附带。可在「放大遮挡」里拖动框住昵称、头像、文件名、位置、车牌、二维码或角色信息，点「完成」后勾选「附上这张截图」。遮挡只应用于本次复制或另存的图片。也可删除原图，保留文字。
+4. 点「复制图文」，切到同一台手机上的聊天框，长按粘贴。今签提供完整文字及一张包含诊断摘要和所选截图的长图。粘贴结果取决于接收应用。若只出现文字，可再点「只复制长图」或「复制单图」。若只出现图片，可返回「问题反馈」复制文字。
+
+复制不会在手机另存图片、ZIP 或 TXT。今签只在内存中暂存最新一份复制图片，最多可读取 3 分钟。另一次今签复制、源图或源记录删除、进程结束都会使旧图片失效。请及时粘贴。系统、输入法和接收应用可能保存各自的剪贴板历史或副本，今签无法将其撤回。部分聊天框仅接受文字，跨设备同步也可能无法传递图片。
+
+如果需要文件，仍可点「另存 ZIP」选择保存位置，包内包含 diagnostics.txt 及勾选的图片。另存的文件由本人管理。
 
 无障碍服务新增截图能力。开启后仅在 Android 14 及以上调用[指定窗口截图](https://developer.android.com/reference/android/accessibilityservice/AccessibilityService#takeScreenshotOfWindow(int,java.util.concurrent.Executor,android.accessibilityservice.AccessibilityService.TakeScreenshotCallback))，每次失败至多保存一张目标应用窗口。成功、只观察、锁屏、未进入目标应用、系统安全窗口及识别出的登录、验证或支付页不截图。系统拒绝时只留文字，若报告提示截图能力未生效，请重新开关今签无障碍服务。
 
