@@ -1,6 +1,6 @@
 # 今签 · Android
 
-[下载 v0.2.2 安装包](https://github.com/Vastr0w0/jinqian-updates/releases/download/v0.2.2/jinqian-v0.2.2.apk) · [最新版及校验文件](https://github.com/Vastr0w0/jinqian-updates/releases/latest) · [更新记录](CHANGELOG.md)
+[下载 v0.2.3 安装包](https://github.com/Vastr0w0/jinqian-updates/releases/download/v0.2.3/jinqian-v0.2.3.apk) · [最新版及校验文件](https://github.com/Vastr0w0/jinqian-updates/releases/latest) · [更新记录](CHANGELOG.md)
 
 今签是一款自用的 Android 签到辅助工具。支持 Android 9 及以上版本。使用前先登录各自的官方应用，检查当前账号和游戏角色。
 
@@ -19,6 +19,8 @@
 本项目与三款应用的运营方无关。请遵守各平台规则。不同版本的页面和系统限制会影响可用性，实际奖励以各官方应用为准。
 
 ## 反馈卡住的问题
+
+从 0.2.3 起，页面会逐层读取，遇到重复引用会跳过已读的同一控件。网盘「我的」页面即使超过 50 层，也能继续查找会员中心。若仍卡住，请保留「最深」「重复引用」「扫描截断」附近的诊断文字。操作过程中切回今签或其他应用会结束任务，请等本轮结束后再打开反馈页。
 
 首页右上角进入「问题反馈」，选择对应应用和记录，检查报告后点「复制报告」或「保存 TXT」。诊断默认开启，只在用户发起任务时记录。最多保留最近 7 天的 15 份，在查看或执行时清理旧记录。可在「管理记录」中关闭或清空。
 
